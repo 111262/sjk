@@ -1,0 +1,9 @@
+# 学生端前端已移除
+
+本项目仅保留管理员前端（`learn_front_mange-master`）用于软件测试。
+
+原学生端前端（`learn_front-master`）的源码已删除，请勿再启动该前端项目。
+
+如需测试，请使用：
+- 后端：`learn_server-master`（端口 8080）
+- 管理员前端：`learn_front_mange-master`（端口 3000）
